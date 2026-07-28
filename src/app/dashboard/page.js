@@ -17,10 +17,10 @@ export default function DashboardPage() {
         isFetching={dashboard.isFetching}
         isError={dashboard.isError}
       >
-        <DashboardStats
+        {/* <DashboardStats
           rh={dashboard.data?.rh}
           lh={dashboard.data?.lh}
-        />
+        /> */}
 
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
 

@@ -46,13 +46,13 @@ export default function RefreshStatus({
 
       </div>
 
-      <div className="mt-3 text-sm text-slate-500">
+      {/* <div className="mt-3 text-sm text-slate-500">
         Auto Refresh : Every 10 Seconds
-      </div>
+      </div> */}
 
-      <div className="text-sm text-slate-500">
+      {/* <div className="text-sm text-slate-500">
         Last Sync : {syncTime}
-      </div>
+      </div> */}
 
     </div>
   );

@@ -133,9 +133,10 @@ export default function ShiftCard({
         />
 
         <InfoRow
-          label="Last Update"
-          value={formatISTDateTime(data.production_time)}
-        />
+  label="Last Update"
+  value={formatISTDateTime(data.created_at)}
+/>
+        
       </CardContent>
     </Card>
   );
