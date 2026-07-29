@@ -127,10 +127,10 @@ export default function ShiftCard({
           value={formatCycleTime(data.cycle_time_sec)}
         />
 
-        <InfoRow
+        {/* <InfoRow
           label="OEE"
           value={`${Number(data.oee?.oee ?? 0).toFixed(2)} %`}
-        />
+        /> */}
 
         <InfoRow
   label="Last Update"
