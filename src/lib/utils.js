@@ -19,7 +19,7 @@ export function formatCycleTime(seconds) {
   const minutes = Math.floor(totalSeconds / 60);
   const remainingSeconds = totalSeconds % 60;
 
-  return `${minutes} min ${remainingSeconds.toFixed(2)} sec`;
+  return `${minutes} min ${remainingSeconds.toFixed(0)} sec`;
 }
 
 // export function formatISTDateTime(dateString) {

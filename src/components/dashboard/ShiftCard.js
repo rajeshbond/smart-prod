@@ -78,7 +78,7 @@ export default function ShiftCard({
       </Card>
     );
   }
-
+  
   return (
     <Card className="overflow-hidden rounded-2xl border-0 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl">
       {/* Header */}

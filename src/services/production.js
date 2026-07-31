@@ -10,5 +10,7 @@ export async function getAssemblyShift(station) {
 
   const response = await api.post(API.ASSEMBLY_SHIFT, payload);
 
+  console.log(response.data)
+
   return response.data;
 }
